@@ -1,13 +1,31 @@
 {
   "name": "mealie-ai-connect",
-  "version": "1.1.0",
-  "description": "Mealie AI Connect — 31 read tools: recipes (7), meal plan (3), shopping (3), foods/categories/tags/units (5), cookbooks (2), users/groups (4), households/system (3), notifications/admin (3), plus getRecentRecipes. Combined with Pro (25) = 56 tools per Plugin Tool Coverage Standard v1.",
+  "version": "2.0.0",
+  "description": "Mealie AI Connect - Goldnat Servio sidecar for Mealie (recipe manager): read-only tools over its REST API (recipes, meal plans, shopping lists, organizers, household). OAuth 2 + PKCE via servio-sidecar-kit.",
   "main": "src/index.js",
-  "scripts": { "start": "node src/index.js" },
-  "keywords": ["mealie", "recipes", "meal-planning", "ai", "mcp", "servio"],
-  "author": "Gold Technology",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "servio",
+    "ai-connect",
+    "mealie",
+    "recipes",
+    "meal-planning",
+    "mcp"
+  ],
   "license": "MIT",
-  "repository": { "type": "git", "url": "https://github.com/chgold/mealie-ai-connect.git" },
-  "engines": { "node": ">=18" },
-  "dependencies": { "express": "^4.19.2", "node-fetch": "^2.7.0" }
+  "dependencies": {
+    "express": "^4.19.2",
+    "node-fetch": "^2.7.0"
+  },
+  "author": "Gold Technology",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chgold/mealie-ai-connect.git"
+  }
 }
